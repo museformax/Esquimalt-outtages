@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rogers outages — Esquimalt, BC</title>
+    <link>https://www.rogers.com/support/outage</link>
+    <description>Planned maintenance and service outages affecting Esquimalt, BC, from the Rogers outage page (British Columbia region). Checked every 30 minutes; an item is added when an Esquimalt entry appears, changes, starts, or is completed/restored. Notices dropping off the page are not posted.</description>
+    <language>en-ca</language>
+    <lastBuildDate>Sun, 13 Dec 2026 23:37:00 -0800</lastBuildDate>
+    <item>
+      <title>Service restored: Esquimalt — Internet, TV, Home Phone (power outage)</title>
+      <link>https://www.rogers.com/support/outage</link>
+      <guid isPermaLink="false">esquimalt-2026-12-13-power-outage-restored-2214</guid>
+      <pubDate>Sun, 13 Dec 2026 23:37:00 -0800</pubDate>
+      <description>Rogers now lists the Esquimalt, BC service interruption (not planned) affecting Internet, TV and Home Phone as restored. Cause: power outage. Start time Dec 13, 2026, 4:10 p.m. PT; last updated Dec 13, 2026, 10:14 p.m. PT, when power and services were restored. This replaces the earlier restored notice updated 2:20 p.m. PT. Mobile: no outages.</description>
+    </item>
+    <item>
+      <title>Service restored: Esquimalt — Internet, TV, Home Phone</title>
+      <link>https://www.rogers.com/support/outage</link>
+      <guid isPermaLink="false">esquimalt-2026-12-13-hydro-outage-restored</guid>
+      <pubDate>Sun, 13 Dec 2026 13:37:00 -0800</pubDate>
+      <description>Rogers now lists the current (not planned) Esquimalt outage affecting Internet, TV and Home Phone as restored: "Current status: Service restored" / "All services have been restored." Cause: hydro outage in area. Last updated Dec 13, 2026, 2:20 p.m. PT as shown on the Rogers outage page; no start, end, or estimated restore time shown. Mobile: no outages.</description>
+    </item>
+    <item>
+      <title>Current outage: Esquimalt — Internet, TV, Home Phone (hydro outage)</title>
+      <link>https://www.rogers.com/support/outage</link>
+      <guid isPermaLink="false">esquimalt-2026-12-13-hydro-outage-current</guid>
+      <pubDate>Sun, 13 Dec 2026 09:37:00 -0800</pubDate>
+      <description>Rogers lists a current (not planned) outage for Esquimalt affecting Internet, TV and Home Phone. Cause: hydro outage. Status: awaiting more information; the hydro provider has been engaged. Last updated 10:07 a.m. PT as shown on the Rogers outage page; no start time or estimated restore time shown. Mobile: no outages.</description>
+    </item>
+    <item>
+      <title>Esquimalt maintenance completed (Dec 10 window)</title>
+      <link>https://www.rogers.com/support/outage</link>
+      <guid isPermaLink="false">esquimalt-2026-12-10-maintenance-completed</guid>
+      <pubDate>Fri, 11 Dec 2026 08:07:00 -0800</pubDate>
+      <description>The planned maintenance for Esquimalt on Thursday, December 10 at 10:00 p.m. PT (about 8 hours; Internet, TV and Home Phone, including 911 calls; network upgrades) is now marked "Maintenance work has been completed" on the Rogers outage page. No current outages.</description>
+    </item>
+    <item>
+      <title>Planned maintenance: Esquimalt, Thu Dec 10, 10:00 p.m. PT (~8 hours)</title>
+      <link>https://www.rogers.com/support/outage</link>
+      <guid isPermaLink="false">esquimalt-2026-12-10-maintenance-announced</guid>
+      <pubDate>Tue, 08 Dec 2026 07:37:00 -0800</pubDate>
+      <description>Rogers lists planned maintenance for Esquimalt on Thursday, December 10 at 10:00 p.m. PT, lasting about 8 hours (to roughly 6:00 a.m. PT). Services affected: Internet, TV and Home Phone, including 911 calls. Cause: network upgrades. Service restores automatically on completion.</description>
+    </item>
+    <item>
+      <title>Esquimalt maintenance completed (Dec 3–4 windows)</title>
+      <link>https://www.rogers.com/support/outage</link>
+      <guid isPermaLink="false">esquimalt-2026-12-03-maintenance-completed</guid>
+      <pubDate>Fri, 04 Dec 2026 07:40:00 -0800</pubDate>
+      <description>Both Esquimalt maintenance windows (Thursday, December 3 at 10:00 p.m. PT, about 8 hours, and Friday, December 4 at 12:00 a.m. PT, about 6 hours; Internet, TV and Home Phone, including 911 calls; network upgrades) are now marked "Maintenance work has been completed" on the Rogers outage page.</description>
+    </item>
+    <item>
+      <title>Planned maintenance: Esquimalt, Fri Dec 4, 12:00 a.m. PT (~6 hours)</title>
+      <link>https://www.rogers.com/support/outage</link>
+      <guid isPermaLink="false">esquimalt-2026-12-04-maintenance-announced</guid>
+      <pubDate>Thu, 03 Dec 2026 07:41:00 -0800</pubDate>
+      <description>A second, overlapping planned maintenance entry for Esquimalt has appeared: Friday, December 4 at 12:00 a.m. PT, about 6 hours. Services affected: Internet, TV and Home Phone, including 911 calls. Cause: network upgrades. This is in addition to the December 3, 10:00 p.m. PT window.</description>
+    </item>
+    <item>
+      <title>Planned maintenance: Esquimalt, Thu Dec 3, 10:00 p.m. PT (~8 hours)</title>
+      <link>https://www.rogers.com/support/outage</link>
+      <guid isPermaLink="false">esquimalt-2026-12-03-maintenance-announced</guid>
+      <pubDate>Tue, 01 Dec 2026 06:11:00 -0800</pubDate>
+      <description>Rogers lists planned maintenance for Esquimalt on Thursday, December 3 at 10:00 p.m. PT, lasting about 8 hours (to roughly 6:00 a.m. PT). Services affected: Internet, TV and Home Phone, including 911 calls. Cause: network upgrades. Service restores automatically on completion.</description>
+    </item>
+    <item>
+      <title>Esquimalt maintenance completed (Nov 19 window)</title>
+      <link>https://www.rogers.com/support/outage</link>
+      <guid isPermaLink="false">esquimalt-2026-11-19-maintenance-completed</guid>
+      <pubDate>Fri, 20 Nov 2026 07:38:00 -0800</pubDate>
+      <description>The planned maintenance for Esquimalt on Thursday, November 19 at 10:00 p.m. PT (about 6 hours; Internet, TV and Home Phone, including 911 calls; network upgrades) is now marked "Maintenance work has been completed" on the Rogers outage page.</description>
+    </item>
+    <item>
+      <title>Planned maintenance: Esquimalt, Thu Nov 19, 10:00 p.m. PT (~6 hours)</title>
+      <link>https://www.rogers.com/support/outage</link>
+      <guid isPermaLink="false">esquimalt-2026-11-19-maintenance-announced</guid>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 -0800</pubDate>
+      <description>Rogers lists planned maintenance for Esquimalt on Thursday, November 19 at 10:00 p.m. PT, lasting about 6 hours. Services affected: Internet, TV and Home Phone, including 911 calls. Cause: network upgrades. An earlier interruption that morning was restored at 11:05 a.m. PT on November 18.</description>
+    </item>
+  </channel>
+</rss>
